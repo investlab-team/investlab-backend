@@ -5,7 +5,8 @@
 ## 명세 파일
 
 - [API 명세서](../requirements/api-specification.md): v1.0 전체 요청·응답·오류·기능 ID. 앞으로 Markdown을 수정한다.
-- [공개 OpenAPI 계약](../../contracts/public-api.yaml): 현재 보안 뼈대의 계약이며 전체 업무 API는 아직 구현되지 않았다.
+- [공개 OpenAPI 계약](../../contracts/public-api.yaml): 상태 확인·이메일 회원가입 계약. 다른 업무 API는 후속 구현이다.
+- [이메일 회원가입 구현과 실행 예시](../development/email-signup.md): Controller·Service·DTO 역할 및 H2에서 호출하는 방법.
 - [기능명세서](../requirements/functional-specification.md): v1.1 필수·권장·후속 범위와 완료 기준.
 - [DB 설계서](../requirements/database-design.md): v1.1 데이터 관계와 테이블·거래 트랜잭션 규칙.
 - [명세 관리와 버전 차이](../requirements/README.md): 수정 기준, 문서 간 차이, PDF 원본 기록.

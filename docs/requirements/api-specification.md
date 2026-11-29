@@ -97,6 +97,8 @@
 
 AUTH-01 회원가입 · 필수 · 인증: 불필요
 
+> 구현 현황 (#48): `/api/v1/auth/signup`의 가입·해시 저장·중복 검증을 구현했다. 이메일 인증 토큰과 메일 발송은 후속 작업으로, 아래 메일 발송 처리는 아직 수행하지 않는다. 현재 요청·응답 상세는 [OpenAPI 계약](../../contracts/public-api.yaml)과 [실행 예시](../development/email-signup.md)를 따른다. 비밀번호 8~72자 제안을 적용하되 BCrypt의 UTF-8 72바이트 상한도 검증한다.
+
 **요청** body: email(string, 필수, 최대254), password(string, 필수, 8\~72자 제안), passwordConfirm(string, 필수), nickname(string, 필수, 2\~30자).
 
 **응답** 201 data:{userId, email, nickname, status:"PENDING_EMAIL"}. 계좌·자금 자동생성 없음.
